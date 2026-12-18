@@ -1,0 +1,21 @@
+{
+  "name": "ExampleSDK",
+  "version": "1.0.0",
+  "summary": "Example iOS SDK specification.",
+  "homepage": "https://example.com",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "Example Team": "sdk@example.com"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "http": "https://example.com/releases/ExampleSDK-1.0.0.zip"
+  },
+  "vendored_frameworks": [
+    "ExampleSDK.xcframework"
+  ]
+}
